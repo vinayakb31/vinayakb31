@@ -1,23 +1,28 @@
 # Hello, I'm a Computer Science Student
 
-I am a developer focused on building efficient, intelligent systems and scaling my own business. I enjoy the intersection of systems programming, AI optimization, and data-driven product design.
+I am a developer focused on building intelligent systems, scalable backend applications, and data-driven solutions. My interests include AI Engineering, LLM optimization, information retrieval, and software development.
 
 ### Current Focus
-* **Systems Programming & AI:** Working with local LLMs, quantization, and CUDA optimization.
-* **Software Development:** Building scalable web applications with Flask, Tailwind, and containerization.
+- **AI Engineering:** Building RAG pipelines, semantic search systems, and embedding-based retrieval solutions.
+- **LLM Optimization:** Exploring local LLM inference, model quantization, and efficient deployment.
+- **Backend Development:** Developing scalable applications and APIs using Python, Flask, and FastAPI.
 
 ### Technical Stack
-* **Languages:** Python, C, SQL.
-* **Frameworks & Tools:** Flask, Tailwind CSS, Docker, Google Cloud Run.
-* **AI/ML:** Local model inference, quantization (TurboQuant, BitsAndBytes), CUDA development.
-* **Analytics:** Advanced Excel, custom automated dashboards.
+- **Languages:** Python, C, SQL.
+- **Frameworks & Tools:** FastAPI, Flask, Docker, Tailwind CSS.
+- **AI/ML:** Sentence Transformers, RAG, Embeddings, Semantic Search, LLM Inference.
+- **Vector Databases:** ChromaDB.
+- **LLM Optimization:** TurboQuant, BitsAndBytes, 4-bit Quantization, CUDA.
+- **Cloud & Analytics:** Google Cloud Run, Advanced Excel, Automated Dashboards.
 
 ### Projects
-* **Baking Sales Dashboard:** A containerized analytics platform to track business performance.
-* **Local LLM Environment:** Optimized 4-bit quantization setup for local inference on NVIDIA hardware.
+- **RAG Pipeline Implementation:** Implemented a Retrieval-Augmented Generation pipeline covering document processing, text chunking with overlap, embedding generation using Sentence Transformers, vector storage with ChromaDB, and semantic retrieval.
+- **Baking Sales Dashboard:** Developed a containerized analytics platform for tracking business performance through data processing and custom dashboards.
+- **Local LLM Environment:** Explored 4-bit quantization and optimized local LLM inference on NVIDIA hardware.
 
 ### Let's Connect
-I am currently looking for software engineering and AI-focused internships. Feel free to reach out to me regarding opportunities or to discuss technical challenges.
 
-* [LinkedIn](https://linkedin.com/in/vinayakbose)
-* [Email](mailto:vinayakbose315@gmail.com)
+Currently seeking opportunities in AI Engineering, Backend Development, and Software Engineering.
+
+- [LinkedIn](https://linkedin.com/in/vinayakbose)
+- [Email](mailto:vinayakbose315@gmail.com)
